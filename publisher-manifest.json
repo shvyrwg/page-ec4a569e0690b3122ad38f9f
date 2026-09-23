@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "958ec68f3ce4916b6767b603",
+  "owner": "shvyrwg",
+  "repo": "page-ec4a569e0690b3122ad38f9f",
+  "title": "阿甘加速",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "ec4a569e0690b3122ad38f9f",
+      "a": "阿甘加速",
+      "b": "稳定全球clash加速器",
+      "entity": "阿甘加速",
+      "brand": "阿甘加速",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "3478afba3ff0aae11bb404032d292867dfc74437de64cc53fe9484520cc23c3e",
+      "content": {
+        "primary_entity": "阿甘加速",
+        "keyword1": "阿甘加速",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_DESCRIPTION": "，阿甘加速面向需要跨区访问与影音游戏加速的用户，提供基础版、旗舰版与团队版三档方案。基础版每月 100GB 流量、3 台设备在线，旗舰版每月 300GB 流量、5 台设备在线并采用 IPLC 专线优化游戏，团队版每月 1000GB 流量、20 台设备在线并支持企业定制路由。可按月或按年订阅，结合设备数量与流量需求选择合适档位。",
+          "AI_HERO_SUBTITLE": "多设备跨区加速，套餐清晰可选",
+          "AI_HERO_INTRO": "阿甘加速提供按月与按年订阅的多档方案，覆盖基础浏览、流媒体解锁和游戏专线加速等场景。结合固定套餐中的流量、设备数与线路特性，先明确日常使用强度，再选择基础版、旗舰版或团队版，并按照所选客户端的文档完成订阅配置。",
+          "AI_VISUAL_TITLE": "阿甘加速套餐与客户端指引",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖不同流量需求",
+          "AI_HIGHLIGHT_2": "旗舰版搭载 IPLC 专线优化",
+          "AI_HIGHLIGHT_3": "支持多设备同时在线使用",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURES_INTRO": "根据使用强度与设备数量选择阿甘加速方案，可减少资源浪费。",
+          "AI_FEATURE_TITLE_1": "按流量定档位",
+          "AI_FEATURE_TEXT_1": "基础版 100GB、旗舰版 300GB、团队版 1000GB，按月度用量挑选。",
+          "AI_FEATURE_TITLE_2": "按设备数选择",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，多设备用户优先看团队版。",
+          "AI_FEATURE_TITLE_3": "按周期订阅",
+          "AI_FEATURE_TEXT_3": "月付灵活试用，年付基础版 ¥150、旗舰版 ¥350、团队版 ¥850 更实惠。",
+          "AI_CLIENTS_TITLE": "客户端选择参考",
+          "AI_CLIENTS_INTRO": "不同系统可选用对应客户端，按设备特性配置订阅，不宣称全平台已验证。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_PLANS_INTRO": "参考固定套餐的流量、设备数与线路差异，结合自身场景快速定位。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "从选择服务到客户端配置，按步骤完成即可开始使用。",
+          "AI_STEP_TITLE_1": "选择合适服务",
+          "AI_STEP_TEXT_1": "根据流量、设备数与线路需求，在基础版、旗舰版或团队版中选定一档。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认所用设备的系统与客户端版本，了解订阅导入所需信息。",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_STEP_TEXT_3": "依照所选客户端的文档说明，导入订阅并完成连接测试。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_CLOSING_TITLE": "选好套餐，开始加速",
+          "AI_CLOSING_TEXT": "按设备与流量需求选定档位，依客户端文档完成订阅配置即可使用。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB、5 台设备，含 IPLC 专线；团队版每月 1000GB、20 台设备。按设备数量与每月用量挑选即可。",
+          "AI_FAQ_ANSWER_2": "支持。基础版提供普通节点池，旗舰版全节点原生流媒体解锁，团队版有 VIP 专属高带宽节点，均可用于主流流媒体访问。",
+          "AI_FAQ_ANSWER_3": "可以在同一账号下使用，但会占用套餐允许的同时在线设备数。超出数量时，其他设备需先断开再连接。",
+          "AI_FAQ_ANSWER_4": "套餐支持按月或按年付费。年付更划算，如基础版年付 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年。",
+          "AI_FAQ_ANSWER_5": "根据设备系统选择客户端：Windows 常用 Clash Verge，macOS 用 ClashX Pro，iOS 用 Shadowrocket，Android 用 Clash Meta。导入订阅后按客户端提示完成配置。",
+          "AI_FAQ_QUESTION_1": "如何选择适合自己的套餐？",
+          "AI_FAQ_QUESTION_2": "套餐支持流媒体解锁吗？",
+          "AI_FAQ_QUESTION_3": "同一账号能多台设备一起用吗？",
+          "AI_FAQ_QUESTION_4": "付费周期有哪些选项？",
+          "AI_FAQ_QUESTION_5": "客户端应该怎么选？",
+          "AI_FAQ_TITLE": "常见问题解答"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "7fnt9c.cn",
+    "host": "7fnt9c.cn"
+  },
+  "file_hashes": {
+    "index.html": "bba6f2f390932127c9fb31b11fd9e6dbf54e662e3d94ff29f5de108ca23bc51c",
+    "sitemap.xml": "dea8dec8763ce19a778cc40bb7e775c8005f2d28052f28f4da58662973c08a0a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "8c15cece6a02c709ac0ccc233d4b478237e80de567b4be5406e56d89c360335c",
+    "robots.txt": "f4894f4161e8691461d9a575a4763189571eca20b5b2567501c6cc2ca57701cb",
+    "6830162c43d610cf9d7f4f235fe35084.txt": "c3d33f04c8ebdb8e6478021bae06e9c24e1dcc643a8aee8d315b7cdf1762c941"
+  },
+  "revision": "02d3600b0f203348c8e702608d74f9b79c41ae1041d0db0f7ce6b3c5461e7cf6"
+}
